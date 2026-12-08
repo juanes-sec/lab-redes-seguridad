@@ -24,6 +24,7 @@ Hallazgo: Al inspeccionar el flujo TCP (Follow → TCP Stream), se evidencia que
 ![Telnet TCP stream](assets/04.Telnet_TCP_stream.png)
 
 SSH (TCP 22 / SSHv2)
+
 Luego de realizar la prueba con Telnet, aplicamos el mismo procedimiento para SSH (puerto 22) colocando el siguiente filtro de visualización en la barra superior:
 ![SSH filtro y paquetes](assets/05.SSH_filtro_y_paquetes.png)
 
@@ -31,3 +32,7 @@ Seleccionamos un paquete de la sesión SSHv2, damos clic derecho y elegimos Foll
 
 Hallazgo: Tras el intercambio inicial de versión y negociación criptográfica, la carga útil de la sesión viaja cifrada e ilegible en el flujo, evitando que un atacante con acceso a la red o mediante un ataque Man-in-the-Middle lea credenciales o comandos en texto plano.
 ![SSH_TCP_stream](assets/06.SSH_TCP_stream.png)
+
+Conclusión y mitigación
+
+SSH es el protocolo estándar para realizar conexiones remotas de forma segura frente a Telnet, ya que protege la confidencialidad de la sesión frente a captura de tráfico o ataques Man-in-the-Middle. En entornos reales se recomienda deshabilitar Telnet, emplear SSHv2 (idealmente con autenticación por llaves), restringir el acceso por firewall/red y vigilar intentos de autenticación o puertos inusuales.
