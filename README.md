@@ -14,4 +14,4 @@ Conectarnos remotamente a un dispositivo o generar tráfico es algo muy común t
 ### Telnet (TCP 23)
 Desde la máquina Kali Linux abrimos **Wireshark** y aplicamos el siguiente filtro de visualización en la barra superior para observar el tráfico relacionado con Telnet:
 tcp.port == 23
-![Telnet filtro][assets/02.Telnet_filtro.png).
+![Telnet filtro](assets/02.Telnet_filtro.png)
