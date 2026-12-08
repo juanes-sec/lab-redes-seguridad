@@ -15,3 +15,8 @@ Conectarnos remotamente a un dispositivo o generar tráfico es algo muy común t
 Desde la máquina Kali Linux abrimos **Wireshark** y aplicamos el siguiente filtro de visualización en la barra superior para observar el tráfico relacionado con Telnet:
 tcp.port == 23
 ![Telnet filtro](assets/02.Telnet_filtro.png)
+
+Posteriormente nos conectamos a la máquina Debian (Objetivo) con la dirección IP 192.168.1.9
+![Telnet paquetes](assets/03.Telnet_paquetes.png)
+
+Hallazgo: Al inspeccionar el flujo TCP (Follow → TCP Stream), se evidencia que la información de acceso —incluyendo el nombre de usuario y la contraseña de prueba— viaja en texto plano dentro del tráfico capturado.
