@@ -20,3 +20,5 @@ Posteriormente nos conectamos a la máquina Debian (Objetivo) con la dirección 
 ![Telnet paquetes](assets/03.Telnet_paquetes.png)
 
 Hallazgo: Al inspeccionar el flujo TCP (Follow → TCP Stream), se evidencia que la información de acceso —incluyendo el nombre de usuario y la contraseña de prueba— viaja en texto plano dentro del tráfico capturado.
+
+![Telnet TCP stream](assets/04.Telnet_TCP_stream.png)
